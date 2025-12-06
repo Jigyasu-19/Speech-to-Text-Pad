@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Speech-to-Text Pad</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>🎤 VoiceNote</h1>
+        <p class="subtitle">Transform your voice into text instantly</p>
+      </div>
+
+      <div class="controls">
+        <button id="start-btn">Start Listening</button>
+        <button id="stop-btn" disabled>Stop Listening</button>
+      </div>
+
+      <div id="status"></div>
+
+      <textarea
+        id="textbox"
+        placeholder="Click 'Start Listening' and speak..."
+      ></textarea>
+
+      <button id="save-btn">Save Note</button>
+
+      <div class="notes-header">
+        <h2>Your Notes</h2>
+        <span class="badge" id="note-count">0</span>
+      </div>
+      <ul id="notes-list">
+        <li class="empty-state">No saved notes yet</li>
+      </ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
